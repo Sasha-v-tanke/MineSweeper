@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="new_game">Новая игра</string>
+    <string name="continue_game">Продолжить</string>
+    <string name="statistics">статистика</string>
+    <string name="settings">настройки</string>
+    <string name="back">назад</string>
+    <string name="size">Размер поля</string>
+    <string name="difficulty">Сложность</string>
+    <string name="mistakes">ошибки</string>
+    <string name="infinity">неограниченно</string>
+    <string name="start_game">Начать</string>
+    <string name="normal">Нормальная</string>
+    <string name="mistakes_count">"Ошибки: "</string>
+    <string name="bombs_count">"Бомбы: "</string>
+</resources>

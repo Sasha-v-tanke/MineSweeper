@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <attr name="BackgroundStyle" format="reference" />
+    <attr name="ButtonStyle" format="reference" />
+    <attr name="InvertedButtonStyle" format="reference" />
+    <attr name="TextStyle" format="reference" />
+
+    <attr name="Cell" format="reference" />
+    <attr name="CellBack" format="reference" />
+    <attr name="OpenCell" format="reference" />
+    <attr name="color1" format="reference" />
+    <attr name="color2" format="reference" />
+    <attr name="color3" format="reference" />
+    <attr name="color4" format="reference" />
+    <attr name="color5" format="reference" />
+    <attr name="color6" format="reference" />
+    <attr name="color7" format="reference" />
+    <attr name="color8" format="reference" />
+</resources>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="BaseButton" parent="">
+        <item name="android:textStyle">bold</item>
+        <item name="android:gravity">center</item>
+        <item name="android:layout_gravity">center</item>
+        <item name="android:padding">4dp</item>
+    </style>
+
+    <style name="DarkOrangeButton" parent="BaseButton">
+        <item name="android:background">@color/orange</item>
+        <item name="android:textColor">@color/black</item>
+    </style>
+
+    <style name="OrangeDarkButton" parent="BaseButton">
+        <item name="android:background">@color/black</item>
+        <item name="android:textColor">@color/orange</item>
+    </style>
+
+    <style name="BaseText" parent="">
+        <item name="android:textStyle">bold</item>
+        <item name="android:gravity">center</item>
+        <item name="android:layout_gravity">center</item>
+        <item name="android:textAlignment">center</item>
+        <item name="android:padding">4dp</item>
+    </style>
+
+    <style name="DarkOrangeText" parent="BaseText">
+        <item name="android:background">@color/black</item>
+        <item name="android:textColor">@color/orange</item>
+    </style>
+
+    <style name="BackgroundBlack">
+        <item name="android:background">@color/black</item>
+    </style>
+
+    <style name="BaseCell" parent="">
+        <item name="android:textStyle">bold</item>
+        <item name="android:gravity">center</item>
+        <item name="android:layout_gravity">center</item>
+        <item name="android:textAlignment">center</item>
+        <item name="android:padding">4dp</item>
+    </style>
+
+    <style name="DarkOrangeCell">
+        <item name="android:background">@color/dark_orange</item>
+        <item name="android:textColor">@color/dark_orange</item>
+    </style>
+</resources>

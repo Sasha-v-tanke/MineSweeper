@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.MineSweeper" parent="Theme.AppCompat.Light.NoActionBar" />
+
+    <style name="Theme.MineSweeper.DarkOrange" parent="Theme.MineSweeper">
+        <item name="BackgroundStyle">@style/BackgroundBlack</item>
+        <item name="TextStyle">@style/DarkOrangeText</item>
+        <item name="ButtonStyle">@style/DarkOrangeButton</item>
+        <item name="InvertedButtonStyle">@style/OrangeDarkButton</item>
+        <item name="Cell">@style/DarkOrangeCell</item>
+        <item name="OpenCell">@color/dark_gray</item>
+        <item name="CellBack">@color/dark_orange</item>
+
+        <item name="color1">@color/cell_text_1</item>
+        <item name="color2">@color/cell_text_2</item>
+        <item name="color3">@color/cell_text_3</item>
+        <item name="color4">@color/cell_text_4</item>
+        <item name="color5">@color/cell_text_5</item>
+        <item name="color6">@color/cell_text_6</item>
+        <item name="color7">@color/cell_text_7</item>
+        <item name="color8">@color/cell_text_8</item>
+    </style>
+</resources>
